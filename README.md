@@ -1,108 +1,111 @@
-```
-██╗     ██╗ ██████╗ ██╗  ██╗████████╗
-██║     ██║██╔════╝ ██║  ██║╚══██╔══╝
-██║     ██║██║  ███╗███████║   ██║
-██║     ██║██║   ██║██╔══██║   ██║
-███████╗██║╚██████╔╝██║  ██║   ██║
-╚══════╝╚═╝ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   INC.
-```
+<div align="center">
 
-# 👋 Hi, I'm Uday aka Kai
+# Hey, I'm Uday 👋
 
-### Forward Deployed Engineer @ Light Inc.
+### Forward Deployed Engineer · CSE Student · Graphic Designer
 
-*Part engineer. Part consultant. Part therapist. Part "have you tried turning it off and on again?"*
+*I turn messy customer problems into working integrations, and I make them look good while doing it.*
 
----
+<br/>
 
-## 🤔 What Even Is a Forward Deployed Engineer?
+[![Website](https://img.shields.io/badge/Website-udayadityaparbat.in-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://udayadityaparbat.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/udayadityaparbat)
+![Location](https://img.shields.io/badge/Kolkata-India-orange?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Profile views](https://komarev.com/ghpvc/?username=Udayadityaparbat&label=Profile%20views&color=1f6feb&style=for-the-badge)
 
-> Regular engineer: "It works on my machine."
-> Me: "Cool, let me go to *your* machine and make it work there."
-
-I get sent to where the problems live: customer sites, weird environments, and calls that start with *"so, quick question..."* (it is never quick). Then I fix things, build things, and translate between "what the customer said" and "what the customer actually needs." These are rarely the same thing.
-
-## 🧬 Personality Diff
-
-```diff
-+ Ships fast
-+ Explains tech without making people cry
-+ Stays calm when prod is on fire
-- Says "it's a quick fix" (it is never a quick fix)
-- Has 47 browser tabs open, 46 of them are Stack Overflow
-- Trusts "it worked in staging" (it never does)
-```
-
-## 🎲 Things I Have Said Out Loud, At Work
-
-- "Interesting... that should not be possible."
-- "Can you share your screen? Wait, not that screen."
-- "It's not a bug, it's an undocumented feature."
-- "Let me just check the logs" *(45 minutes later)* "...the logs are also broken."
-- "No, I did not touch anything." *(I touched something.)*
-
-## 🧰 Tech I Use (and Occasionally Yell At)
-
-| Tool | Relationship Status |
-|------|---------------------|
-| Python | 💍 Married |
-| JavaScript / TypeScript | 😤 It's complicated |
-| SQL | ❤️ Old reliable |
-| Docker | 📦 Works until it doesn't |
-| Git | 🔥 `git push --force` and pray |
-| Linux terminal | 😎 Feels like hacking, is mostly `ls` |
-| Regex | 💀 Write once, fear forever |
-
-## 📈 My Week, Statistically
-
-```
-Meetings that could've been an email ████████████████░░  85%
-Actual coding                        ██████░░░░░░░░░░░░  30%
-Debugging                            ███████████░░░░░░░  55%
-Coffee                               ████████████████████  ∞
-Sleep                                ██░░░░░░░░░░░░░░░░  lol
-```
-*(Yes, it adds up to more than 100%. Forward deployed math.)*
-
-## 🐛 The Debugging Lifecycle
-
-```
-1. "This can't be broken."
-2. "Okay it's broken, but it's not my code."
-3. "Okay it's my code, but it's a small thing."
-4. *stares at a missing semicolon for 2 hours*
-5. "I am a genius." (fixed it, forgot it was my mistake)
-```
-
-## 🚀 What I'm Up To
-
-- 🔭 Building & deploying solutions with customers at **Light Inc.**
-- 🌱 Learning: Rust, system design, and how to say "no" politely
-- 💬 Ask me about: integrations, customer chaos, debugging at 2 AM
-- 🎧 Fun fact: I cannot code without music. Silence is too loud.
-
-## 🏆 Achievements Unlocked
-
-- 🥇 **First Deploy**: nothing exploded
-- 🔥 **Trial by Fire**: prod went down, I stayed calm (outside)
-- 🎭 **Customer Whisperer**: translated "make it pop" into actual requirements
-- 🌙 **Night Owl**: pushed a commit at 3:07 AM, regretted it at 3:08 AM
-
-## 📫 Let's Talk
-
-Got a weird problem? Great, those are my favorite.
-
-- 💼 [LinkedIn](https://linkedin.com/in/your-handle)
-- 📧 [you@example.com](mailto:you@example.com)
-- 🐦 [Twitter / X](https://twitter.com/your-handle)
+</div>
 
 ---
 
-```
-$ git commit -m "fixed it"
-$ git push origin main
-> 🙏 please work please work please work
-> ✅ it worked (nobody knows why)
+## 🧑‍💻 About Me
+
+- 🏢 Working as a **Forward Deployed Engineer at Light**, handling customer sites, integrations, and the "it works on my machine" moments that come with them
+- 🎓 Studying **Computer Science Engineering**
+- 🎨 Part-time **graphic designer**, so I care how things look, not just whether they run
+- 🌱 Currently learning **Rust**
+- ☕ Fueled by coffee and music. I genuinely cannot code in silence
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175c2?style=for-the-badge&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479a1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-learning-dea584?style=for-the-badge&logo=rust&logoColor=black)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-f69220?style=for-the-badge&logo=pnpm&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| [**vayu2**](https://github.com/Udayadityaparbat/vayu2) | Mobile app project built with Dart | ![Dart](https://img.shields.io/badge/-Dart-0175c2?logo=dart&logoColor=white) |
+| [**PaperBot**](https://github.com/Udayadityaparbat/PaperBot) | Automation bot written in Python | ![Python](https://img.shields.io/badge/-Python-3776ab?logo=python&logoColor=white) |
+| [**LinkSwift**](https://github.com/Udayadityaparbat/LinkSwift) | Fast, lightweight link tool for the web | ![JavaScript](https://img.shields.io/badge/-JavaScript-f7df1e?logo=javascript&logoColor=black) |
+| [**maa**](https://github.com/Udayadityaparbat/maa) | Web project built with HTML | ![HTML](https://img.shields.io/badge/-HTML-e34f26?logo=html5&logoColor=white) |
+
+> 💡 More work lives in my [repositories](https://github.com/Udayadityaparbat?tab=repositories). Contributions and feedback are always welcome.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Udayadityaparbat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Udayadityaparbat&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Udayadityaparbat&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🔭 What My Week Looks Like
+
+```text
+Customer calls and integrations   ████████████░░░░░░░░   55%
+Debugging (and re-debugging)      ██████░░░░░░░░░░░░░░   30%
+Learning something new            ███░░░░░░░░░░░░░░░░░   15%
 ```
 
-<sub>⭐ Built with pure text, zero images, and 3 cups of coffee.</sub>
+**My debugging lifecycle:**
+`It's broken` → `It can't be my code` → `It's definitely my code` → `Fixed. Never speak of it again.`
+
+---
+
+## 🏆 Achievements
+
+![Pull Shark](https://img.shields.io/badge/Achievement-Pull_Shark_🦈-1f6feb?style=flat-square)
+![First Deploy](https://img.shields.io/badge/First_deploy-survived-success?style=flat-square)
+![Late Night Commit](https://img.shields.io/badge/Late_night_commits-unlocked-purple?style=flat-square)
+
+---
+
+## 🤝 Let's Connect
+
+I'm happy to chat about integrations, design, open source, or what to learn next.
+
+- 🌐 Portfolio: [udayadityaparbat.in](https://udayadityaparbat.in)
+- 💼 LinkedIn: [linkedin.com/in/udayadityaparbat](https://linkedin.com/in/udayadityaparbat)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="footer" />
+
+*Thanks for stopping by. Now go commit something!* ⭐
+
+</div>

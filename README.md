@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Kai, Forward Deployed Engineer. Press start." width="100%" />
+<img src="assets/banner.svg" alt="Kai, Forward Deployed Engineer. Insert coin to continue." width="100%" />
+
+<img src="assets/ticker.svg" alt="Open to collabs. TypeScript loading. Coffee level max." width="100%" />
 
 <br/>
 
@@ -11,21 +13,15 @@
 
 </div>
 
-<img src="assets/h-about.svg" alt="About me" width="100%" />
+<img src="assets/h-about.svg" alt="Boot log" width="100%" />
 
-```text
-╔══════════════════════════════════════════════╗
-║  NAME    : Kai (a.k.a. Uday)                 ║
-║  CLASS   : Forward Deployed Engineer         ║
-║  GUILD   : Light                             ║
-║  SIDE    : CSE student + graphic designer    ║
-║  BASE    : Kolkata, India                    ║
-║  LEARNING: TypeScript + Rust (loading...)    ║
-║  POWER-UP: Coffee + music                    ║
-╚══════════════════════════════════════════════╝
-```
+<div align="center">
 
-Hey, I'm Kai. I turn messy customer problems into working integrations, and I make them look good while doing it. I can't code in silence, so the headphones are always on.
+<img src="assets/terminal.svg" alt="Terminal: whoami, role, base, learning, fuel" width="100%" />
+
+</div>
+
+I turn messy customer problems into working integrations, and I make them look good while doing it. I can't code in silence, so the headphones are always on.
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
@@ -91,6 +87,28 @@ LEARNING SOMETHING NEW         ███░░░░░░░░░░░░░�
 ![Pull Shark](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Pull_Shark-00f5d4?style=flat-square&labelColor=0f0e17)
 ![First Deploy](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-First_deploy_survived-ff8906?style=flat-square&labelColor=0f0e17)
 ![Late Night](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Late_night_commit-e53170?style=flat-square&labelColor=0f0e17)
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/h-secret.svg" alt="Secret level" width="100%" />
+
+<details>
+<summary><b>🕹️ CHEAT CODES (click to unlock)</b></summary>
+
+<br/>
+
+```text
+↑ ↑ ↓ ↓ ← → ← → B A START
+
+CHEAT ACTIVATED: INFINITE COFFEE
+```
+
+- **Best debugging tool:** `console.log("here")`, then `console.log("here 2")`
+- **Final boss:** "it works on my machine"
+- **Power-up:** headphones, music, and one more coffee
+- **Currently grinding:** TypeScript, so fewer `undefined is not a function` moments
+
+</details>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 

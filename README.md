@@ -6,10 +6,10 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/WEBSITE-udayadityaparbat.in-ff8906?style=for-the-badge&labelColor=0f0e17)](https://udayadityaparbat.in)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7f5af0?style=for-the-badge&labelColor=0f0e17)](https://linkedin.com/in/udayadityaparbat)
-![Location](https://img.shields.io/badge/MAP-KOLKATA,_IN-00f5d4?style=for-the-badge&labelColor=0f0e17)
-![Views](https://komarev.com/ghpvc/?username=Udayadityaparbat&label=PLAYERS+VISITED&color=e53170&style=for-the-badge&labelColor=0f0e17)
+[![Website](https://img.shields.io/badge/WEBSITE-udayadityaparbat.in-e8630a?style=for-the-badge&labelColor=fff3e6)](https://udayadityaparbat.in)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-6741d9?style=for-the-badge&labelColor=fff3e6)](https://linkedin.com/in/udayadityaparbat)
+![Location](https://img.shields.io/badge/MAP-KOLKATA,_IN-0f9b8e?style=for-the-badge&labelColor=fff3e6)
+![Views](https://komarev.com/ghpvc/?username=Udayadityaparbat&label=PLAYERS+VISITED&color=d6336c&style=for-the-badge&labelColor=fff3e6)
 
 </div>
 
@@ -68,7 +68,7 @@ More side quests live in my [repositories](https://github.com/Udayadityaparbat?t
 
 <img src="assets/stats.svg" alt="Repos, followers, contributions, streak" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=Udayadityaparbat&theme=synthwave&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Udayadityaparbat&background=FFFAF3&border=6741D9&ring=D6336C&fire=E8630A&currStreakNum=1F1B2E&sideNums=1F1B2E&currStreakLabel=0F9B8E&sideLabels=6741D9&dates=6B6880&stroke=ECE6F7&border_radius=0" alt="GitHub streak" />
 
 </div>
 
@@ -84,9 +84,9 @@ LEARNING SOMETHING NEW         ███░░░░░░░░░░░░░�
 
 **Debugging lifecycle:** `It's broken` → `It can't be my code` → `It's definitely my code` → `Fixed. Never speak of it again.`
 
-![Pull Shark](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Pull_Shark-00f5d4?style=flat-square&labelColor=0f0e17)
-![First Deploy](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-First_deploy_survived-ff8906?style=flat-square&labelColor=0f0e17)
-![Late Night](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Late_night_commit-e53170?style=flat-square&labelColor=0f0e17)
+![Pull Shark](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Pull_Shark-0f9b8e?style=flat-square&labelColor=fff3e6)
+![First Deploy](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-First_deploy_survived-e8630a?style=flat-square&labelColor=fff3e6)
+![Late Night](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Late_night_commit-d6336c?style=flat-square&labelColor=fff3e6)
 
 <img src="assets/divider.svg" alt="" width="100%" />
 

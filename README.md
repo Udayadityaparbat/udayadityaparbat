@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=light2" alt="Kai, Forward Deployed Engineer. Insert coin to continue." width="100%" />
+<img src="light/banner.svg" alt="Kai, Forward Deployed Engineer. Insert coin to continue." width="100%" />
 
-<img src="assets/ticker.svg?v=light2" alt="Open to collabs. TypeScript loading. Coffee level max." width="100%" />
+<img src="light/ticker.svg" alt="Open to collabs. TypeScript loading. Coffee level max." width="100%" />
 
 <br/>
 
@@ -13,23 +13,23 @@
 
 </div>
 
-<img src="assets/h-about.svg?v=light2" alt="Boot log" width="100%" />
+<img src="light/h-about.svg" alt="Boot log" width="100%" />
 
 <div align="center">
 
-<img src="assets/terminal.svg?v=light2" alt="Terminal: whoami, role, base, learning, fuel" width="100%" />
+<img src="light/terminal.svg" alt="Terminal: whoami, role, base, learning, fuel" width="100%" />
 
 </div>
 
 I turn messy customer problems into working integrations, and I make them look good while doing it. I can't code in silence, so the headphones are always on.
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-stack.svg?v=light2" alt="Inventory" width="100%" />
+<img src="light/h-stack.svg" alt="Inventory" width="100%" />
 
 <div align="center">
 
-<img src="assets/skills.svg?v=light2" alt="Skill levels: JavaScript, Python, HTML, Dart, SQL, TypeScript, Rust" width="560" />
+<img src="light/skills.svg" alt="Skill levels: JavaScript, Python, HTML, Dart, SQL, TypeScript, Rust" width="560" />
 
 <br/><br/>
 
@@ -47,9 +47,9 @@ I turn messy customer problems into working integrations, and I make them look g
 
 </div>
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-quests.svg?v=light2" alt="Quests" width="100%" />
+<img src="light/h-quests.svg" alt="Quests" width="100%" />
 
 | Level | Quest | Description | Loot |
 | :-: | :-- | :-- | :-: |
@@ -60,21 +60,21 @@ I turn messy customer problems into working integrations, and I make them look g
 
 More side quests live in my [repositories](https://github.com/Udayadityaparbat?tab=repositories).
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-stats.svg?v=light2" alt="Player stats" width="100%" />
+<img src="light/h-stats.svg" alt="Player stats" width="100%" />
 
 <div align="center">
 
-<img src="assets/stats.svg?v=light2" alt="Repos, followers, contributions, streak" width="100%" />
+<img src="light/stats.svg" alt="Repos, followers, contributions, streak" width="100%" />
 
 <img src="https://streak-stats.demolab.com?user=Udayadityaparbat&background=FFFAF3&border=6741D9&ring=D6336C&fire=E8630A&currStreakNum=1F1B2E&sideNums=1F1B2E&currStreakLabel=0F9B8E&sideLabels=6741D9&dates=6B6880&stroke=ECE6F7&border_radius=0" alt="GitHub streak" />
 
 </div>
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-week.svg?v=light2" alt="Daily log" width="100%" />
+<img src="light/h-week.svg" alt="Daily log" width="100%" />
 
 ```text
 CUSTOMER CALLS + INTEGRATIONS  ███████████░░░░░░░░░  55%
@@ -88,9 +88,9 @@ LEARNING SOMETHING NEW         ███░░░░░░░░░░░░░�
 ![First Deploy](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-First_deploy_survived-e8630a?style=flat-square&labelColor=fff3e6)
 ![Late Night](https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-Late_night_commit-d6336c?style=flat-square&labelColor=fff3e6)
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-secret.svg?v=light2" alt="Secret level" width="100%" />
+<img src="light/h-secret.svg" alt="Secret level" width="100%" />
 
 <details>
 <summary><b>🕹️ CHEAT CODES (click to unlock)</b></summary>
@@ -110,9 +110,9 @@ CHEAT ACTIVATED: INFINITE COFFEE
 
 </details>
 
-<img src="assets/divider.svg?v=light2" alt="" width="100%" />
+<img src="light/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-connect.svg?v=light2" alt="Connect" width="100%" />
+<img src="light/h-connect.svg" alt="Connect" width="100%" />
 
 Want to talk integrations, design, open source, or what to learn next? Join my party:
 
